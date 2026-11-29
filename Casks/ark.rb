@@ -1,6 +1,6 @@
 cask "ark" do
-  version "0.26.0"
-  sha256 "3ff0572fe9c2407179524c2e6b9b4e0b374e0b9a3da8efae4b4bc085957b4fa9"
+  version "0.28.0"
+  sha256 "8190a3b27a5a4b70c7a199201e7dbe166023280a486d255eb39027f5da048a93"
 
   url "https://relay.cloudbluedigital.co.uk/r/downloads/ark/#{version}/darwin-dmg/arm64"
   name "Ark"
